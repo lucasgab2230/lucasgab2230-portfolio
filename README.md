@@ -11,4 +11,4 @@ Stack:
 - Responsive Design
 - Formspree
 
-Made with U+2764 by Lucas Witchemichen! &copy; 2025. All rights reserved.
+Made with ❤️ by Lucas Witchemichen! &copy; 2025. All rights reserved.
